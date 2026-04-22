@@ -1,0 +1,26 @@
+class Personaje():
+    def __init__(self, nombre,apellido):
+        self.nombre=nombre
+        self.apellido = apellido
+mipersonaje=Personaje("harry","potter")
+print(f"mi nombre es {mipersonaje.nombre} y mi apellido es {mipersonaje.apellido}")
+
+class Dinosaurio():
+    def __init__(self,nombre):
+        self.nombre = nombre
+midinosaurio1=Dinosaurio("T_REX")
+midinosaurio2=Dinosaurio("velociraptor")
+midinosaurio3=Dinosaurio("CAT")
+print(midinosaurio1.nombre)
+print(midinosaurio2.nombre)
+print(midinosaurio3.nombre)
+
+class Plataformastreaming():
+    def __init__(self,nombre):
+        self.nombre = nombre
+plataforma1=Plataformastreaming("Netflix")
+plataforma2=Plataformastreaming("hbo_max")
+plataforma3=Plataformastreaming("amazon_prime_video")
+print(plataforma1.nombre)
+print(plataforma2.nombre)
+print(plataforma3.nombre)
